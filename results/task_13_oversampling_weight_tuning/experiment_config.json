@@ -1,0 +1,22 @@
+{
+    "experiments": {
+        "C_oversampling_no_weights": "none",
+        "E_oversampling_balanced_weights": "balanced",
+        "F_oversampling_sqrt_weights": "sqrt"
+    },
+    "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+    ],
+    "target_count": 5000,
+    "learning_rate": 0.05,
+    "batch_size": 32,
+    "max_epochs": 100,
+    "patience": 12,
+    "l2": 0.01,
+    "best_candidate": "F_oversampling_sqrt_weights",
+    "best_seed": 11
+}

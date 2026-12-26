@@ -1,0 +1,29 @@
+{
+    "method": "SHAP Permutation Explainer",
+    "model": "PSO Optimized MLPClassifier",
+    "model_path": "C:\\Users\\User\\Downloads\\AI381_Lab6_Starter\\opto_project\\results\\hyperparameter_optimization\\best_optimized_mlp.joblib",
+    "explained_dataset": "test_selected.csv",
+    "number_of_records": 6000,
+    "number_of_original_features": 8,
+    "background_size": 100,
+    "max_evaluations": 85,
+    "accuracy": 0.9978333333333333,
+    "macro_f1": 0.9960275900281971,
+    "classes": [
+        "CRITICAL",
+        "HIGH",
+        "LOW",
+        "MEDIUM"
+    ],
+    "most_influential_feature": "confidentiality_impact",
+    "feature_importance": {
+        "confidentiality_impact": 0.14590385657676633,
+        "availability_impact": 0.14331038102583343,
+        "integrity_impact": 0.13257702737166707,
+        "privileges_required": 0.11648330989817589,
+        "scope": 0.0883248350992988,
+        "user_interaction": 0.07579265944740075,
+        "attack_vector": 0.06870921800037601,
+        "attack_complexity": 0.04828599537566219
+    }
+}

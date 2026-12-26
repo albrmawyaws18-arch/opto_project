@@ -1,0 +1,107 @@
+{
+    "train_subset": 5000,
+    "validation_subset": 2000,
+    "features": [
+        "attack_vector",
+        "attack_complexity",
+        "privileges_required",
+        "user_interaction",
+        "scope",
+        "confidentiality_impact",
+        "integrity_impact",
+        "availability_impact"
+    ],
+    "target": "base_severity",
+    "seeds": [
+        11,
+        22,
+        33
+    ],
+    "metaheuristic_evaluations_per_algorithm_per_seed": 40,
+    "GA": {
+        "population_size": 8,
+        "generations": 4,
+        "evaluations": 40
+    },
+    "PSO": {
+        "particles": 8,
+        "iterations": 5,
+        "evaluations": 40,
+        "inertia": 0.7,
+        "c1": 1.5,
+        "c2": 1.5
+    },
+    "SA": {
+        "evaluations": 40,
+        "initial_temperature": 1.0,
+        "cooling_rate": 0.9
+    },
+    "MLP": {
+        "architectures": [
+            [
+                32
+            ],
+            [
+                64,
+                32
+            ],
+            [
+                128,
+                64,
+                32
+            ]
+        ],
+        "activations": [
+            "relu",
+            "tanh"
+        ],
+        "learning_rate_range": [
+            0.0001,
+            0.1
+        ],
+        "alpha_range": [
+            1e-05,
+            0.1
+        ],
+        "batch_sizes": [
+            32,
+            64,
+            128
+        ],
+        "max_iter": 80
+    },
+    "GD_learning_rates": [
+        0.05,
+        0.1,
+        0.5,
+        1.0
+    ],
+    "SGD_settings": [
+        [
+            0.01,
+            32
+        ],
+        [
+            0.03,
+            32
+        ],
+        [
+            0.05,
+            32
+        ],
+        [
+            0.05,
+            64
+        ],
+        [
+            0.05,
+            128
+        ]
+    ],
+    "Newton_damping": [
+        1e-05,
+        0.0001,
+        0.001,
+        0.01
+    ]
+}
