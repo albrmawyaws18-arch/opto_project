@@ -1,0 +1,2 @@
+model,validation_accuracy,validation_macro_f1,objective_value,unique_evaluations
+MLP - GA Optimized,0.9983333333333333,0.997672721306217,0.002327278693783019,80

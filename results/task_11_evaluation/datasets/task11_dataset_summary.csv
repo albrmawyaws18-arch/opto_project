@@ -1,0 +1,6 @@
+scenario,rows,unique_combinations,count_LOW,count_MEDIUM,count_HIGH,count_CRITICAL
+Historical,6000,552,249,2450,2635,666
+Covariate Shift,4996,535,213,2025,2238,520
+Label Shift,5100,521,240,2160,2100,600
+Concept Drift,6000,552,207,2038,2574,1181
+Emerging Class,6000,552,249,2450,2635,666

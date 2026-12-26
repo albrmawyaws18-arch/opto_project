@@ -1,0 +1,21 @@
+{
+    "optimization_algorithm": "Genetic Algorithm (GA)",
+    "classifier": "MLP Neural Network",
+    "objective": "Minimize 1 - Validation Macro-F1",
+    "best_hyperparameters": {
+        "hidden_layer_sizes": [
+            32
+        ],
+        "activation": "relu",
+        "learning_rate_init": 0.01,
+        "alpha": 0.001,
+        "batch_size": 32
+    },
+    "best_objective_value": 0.0030164623046929906,
+    "validation_macro_f1": 0.996983537695307,
+    "validation_accuracy": 0.9988333333333334,
+    "population_size": 8,
+    "generations": 10,
+    "unique_model_evaluations": 22,
+    "random_state": 42
+}

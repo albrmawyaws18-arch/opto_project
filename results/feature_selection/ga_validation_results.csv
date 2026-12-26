@@ -1,0 +1,3 @@
+model,number_of_features,validation_macro_f1,fitness
+All features,11,0.9621989969358521,0.9521989969358521
+GA selected features,8,0.9864622330911138,0.9791895058183865

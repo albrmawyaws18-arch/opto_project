@@ -1,0 +1,26 @@
+{
+    "optimization_algorithm": "Simulated Annealing (SA)",
+    "classifier": "MLP Neural Network",
+    "objective": "Minimize 1 - Validation Macro-F1",
+    "best_hyperparameters": {
+        "hidden_layer_sizes": [
+            128,
+            64
+        ],
+        "activation": "relu",
+        "learning_rate_init": 0.00035486129798045047,
+        "alpha": 0.0002795255278750789,
+        "batch_size": 32
+    },
+    "best_objective_value": 0.0020383442410215613,
+    "validation_macro_f1": 0.9979616557589784,
+    "validation_accuracy": 0.9986666666666667,
+    "max_evaluations": 80,
+    "unique_model_evaluations": 80,
+    "duplicate_attempts": 25,
+    "initial_temperature": 1.0,
+    "cooling_rate": 0.9,
+    "minimum_temperature": 0.001,
+    "optimization_time_seconds": 392.55941939353943,
+    "random_state": 42
+}

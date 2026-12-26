@@ -1,0 +1,4 @@
+dataset,records,number_of_features,target_column,missing_feature_values,missing_target_values,class_LOW,class_MEDIUM,class_HIGH,class_CRITICAL
+train,18000,8,base_severity,16869,0,799,8285,7182,1734
+validation,6000,8,base_severity,0,0,229,2988,2248,535
+test,6000,8,base_severity,0,0,249,2450,2635,666

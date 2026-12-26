@@ -1,0 +1,12 @@
+feature,selected
+epss_score,0
+epss_perc,0
+cisa_kev,0
+attack_vector,1
+attack_complexity,1
+privileges_required,1
+user_interaction,1
+scope,1
+confidentiality_impact,1
+integrity_impact,1
+availability_impact,1

@@ -1,0 +1,40 @@
+{
+    "dataset": "Selected CVSS dataset",
+    "train_rows": 18000,
+    "validation_rows": 6000,
+    "features": [
+        "attack_vector",
+        "attack_complexity",
+        "privileges_required",
+        "user_interaction",
+        "scope",
+        "confidentiality_impact",
+        "integrity_impact",
+        "availability_impact"
+    ],
+    "encoded_features": 33,
+    "classes": [
+        "CRITICAL",
+        "HIGH",
+        "LOW",
+        "MEDIUM"
+    ],
+    "regularization": 0.01,
+    "max_epochs": 40,
+    "newton_max_iterations": 25,
+    "patience": 8,
+    "random_seed": 42,
+    "experiments": [
+        "GD: learning rates 0.1, 0.5, 1.0",
+        "SGD: learning rates 0.01, 0.05; batch sizes 64, 256",
+        "Newton: damping 0.0001, 0.01, 0.1"
+    ],
+    "metrics": [
+        "train_accuracy",
+        "train_macro_f1",
+        "accuracy",
+        "macro_f1",
+        "best_validation_loss",
+        "execution_time_seconds"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "preprocessing_strategy": "Unknown",
+    "model": "MLP Neural Network",
+    "accuracy": 0.9976666666666667,
+    "balanced_accuracy": 0.9957974567621405,
+    "macro_precision": 0.9969948133166179,
+    "macro_recall": 0.9957974567621405,
+    "macro_f1": 0.9963938933577077,
+    "weighted_precision": 0.9976688998111239,
+    "weighted_recall": 0.9976666666666667,
+    "weighted_f1": 0.9976658042826474
+}

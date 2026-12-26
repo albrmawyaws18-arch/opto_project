@@ -1,0 +1,3 @@
+group,records,accuracy,macro_f1,weighted_f1
+Seen combinations,5806,1.0,1.0,1.0
+New combinations,194,0.9278350515463918,0.8759958152397695,0.9265179152661996

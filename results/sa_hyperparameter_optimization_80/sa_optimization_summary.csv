@@ -1,0 +1,2 @@
+model,validation_accuracy,validation_macro_f1,objective_value,unique_evaluations,optimization_time_seconds
+MLP - SA Optimized,0.9986666666666667,0.9979616557589784,0.0020383442410215613,80,392.55941939353943

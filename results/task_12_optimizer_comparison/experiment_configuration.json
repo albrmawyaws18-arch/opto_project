@@ -1,0 +1,17 @@
+{
+    "architecture": [
+        64,
+        32,
+        16
+    ],
+    "activation": "tanh",
+    "batch_size": 64,
+    "epochs": 50,
+    "seed": 42,
+    "device": "cpu",
+    "learning_rates": {
+        "SGD": 0.01,
+        "Adam": 0.001,
+        "RMSprop": 0.001
+    }
+}

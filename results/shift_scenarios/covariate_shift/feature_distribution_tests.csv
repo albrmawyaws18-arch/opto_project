@@ -1,0 +1,11 @@
+feature,feature_type,test,test_statistic,p_value,old_mean,new_mean,old_median,new_median,degrees_of_freedom,cramers_v,adjusted_p_value,significant_after_correction
+epss_score,numeric,Kolmogorov-Smirnov,0.5506111111111112,0.0,0.038153444999999994,0.012778956666666666,0.01218,0.00355,,,0.0,True
+epss_perc,numeric,Kolmogorov-Smirnov,0.5507777777777778,0.0,0.6457852577777778,0.3306234333333333,0.6872750000000001,0.29366000000000003,,,0.0,True
+attack_vector,categorical,Chi-square,47.647149850758304,2.5313673879769026e-10,,,,,3.0,0.04455668199550167,2.5313673879769026e-09,True
+attack_complexity,categorical,Chi-square,752.63895818037,3.685757843618755e-164,,,,,2.0,0.17708742640528927,3.685757843618755e-163,True
+privileges_required,categorical,Chi-square,2794.489577815288,0.0,,,,,3.0,0.3412287586682923,0.0,True
+user_interaction,categorical,Chi-square,2527.5715454475953,0.0,,,,,2.0,0.32452346765729667,0.0,True
+scope,categorical,Chi-square,2503.1661028544204,0.0,,,,,2.0,0.32295291857937153,0.0,True
+confidentiality_impact,categorical,Chi-square,2105.306871034687,0.0,,,,,4.0,0.2961775137083254,0.0,True
+integrity_impact,categorical,Chi-square,2434.875795392704,0.0,,,,,4.0,0.31851712378043767,0.0,True
+availability_impact,categorical,Chi-square,2630.830158740417,0.0,,,,,4.0,0.3310859756631964,0.0,True

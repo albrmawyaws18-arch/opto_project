@@ -1,0 +1,5 @@
+original_label,new_label,record_count,drift_rate
+CRITICAL,HIGH,42,0.45
+HIGH,CRITICAL,3591,0.45
+LOW,MEDIUM,278,0.45
+MEDIUM,HIGH,4189,0.45

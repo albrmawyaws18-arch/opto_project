@@ -1,0 +1,4 @@
+scenario,requested_drift_rate,total_training_records,eligible_training_records,changed_records,actual_drift_rate,total_attack_groups,changed_groups,fully_changed_groups,validation_unchanged,test_unchanged
+drift_15,0.15,18000,18000,2700,0.15,93,21,20,True,True
+drift_30,0.3,18000,18000,5400,0.3,93,34,33,True,True
+drift_45,0.45,18000,18000,8100,0.45,93,41,40,True,True

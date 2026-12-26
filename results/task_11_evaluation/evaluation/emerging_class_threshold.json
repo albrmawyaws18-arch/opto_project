@@ -1,0 +1,6 @@
+{
+    "threshold": 0.9933634110136145,
+    "method": "5th percentile of maximum predicted probability among correctly classified known validation records",
+    "validation_records": 5771,
+    "correct_validation_records": 5756
+}

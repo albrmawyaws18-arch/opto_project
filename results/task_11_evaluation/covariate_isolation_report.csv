@@ -1,0 +1,9 @@
+feature,p_value,distribution_changed
+attack_vector,6.801018837148575e-07,True
+attack_complexity,0.8246188999811124,False
+privileges_required,0.42757771442158476,False
+user_interaction,0.8360624960404425,False
+scope,0.3958529626899153,False
+confidentiality_impact,0.316478394002389,False
+integrity_impact,0.3896965920835319,False
+availability_impact,0.4984006899640955,False

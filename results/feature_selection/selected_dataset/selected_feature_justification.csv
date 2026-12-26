@@ -1,0 +1,9 @@
+feature,description,scientific_justification,selection_method
+attack_vector,Describes how an attacker can access or exploit the vulnerability.,"Represents the accessibility and attack path of a vulnerability, which is relevant to severity assessment.",Genetic Algorithm
+attack_complexity,Describes the conditions beyond the attacker's control that affect exploitation difficulty.,Captures the difficulty of exploiting a vulnerability and provides information relevant to its severity.,Genetic Algorithm
+privileges_required,Indicates the privileges an attacker must have before exploiting the vulnerability.,Represents the access requirements for exploitation and helps characterize vulnerability risk.,Genetic Algorithm
+user_interaction,Indicates whether another user's interaction is required for exploitation.,"Captures whether exploitation depends on user action, which is relevant to vulnerability exploitability.",Genetic Algorithm
+scope,Describes whether exploitation can affect resources beyond the vulnerable component's security authority.,Provides information about the potential reach and impact of a vulnerability.,Genetic Algorithm
+confidentiality_impact,Describes the potential impact on the confidentiality of information.,Represents the potential exposure of sensitive information caused by a vulnerability.,Genetic Algorithm
+integrity_impact,Describes the potential impact on the integrity of information or resources.,Captures the potential for unauthorized modification of information or resources.,Genetic Algorithm
+availability_impact,Describes the potential impact on the availability of systems or resources.,Represents the potential disruption of systems or services caused by a vulnerability.,Genetic Algorithm

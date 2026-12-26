@@ -1,0 +1,9 @@
+scenario,check,passed
+Covariate Shift,Original feature-label pairs retained,True
+Covariate Shift,At least one feature distribution changed,True
+Label Shift,Original feature-label pairs retained,True
+Label Shift,Class proportions changed,True
+Concept Drift,Feature combinations unchanged,True
+Concept Drift,At least one label changed,True
+Emerging Class,LOW absent from training,True
+Emerging Class,LOW present in test,True
