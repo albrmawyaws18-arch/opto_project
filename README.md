@@ -35,3 +35,59 @@ The project uses the CVE CISA EPSS enriched dataset.
 - MEDIUM
 - HIGH
 - CRITICAL
+## Setup
+
+```
+pip install -r requirements.txt
+```
+
+## How to Run
+
+Run all scripts from the project root, for example `python src/data_preparation.py`, in this order:
+
+1. Data: `data_preparation`, `genetic_feature_selection`, `selected_dataset`
+2. Models: `missing_values_comparison`, `analyze_validation_generalization`, `hyperparameter_optimization` (PSO), `ga_hyperparameter_optimization_v2` (GA)
+3. Shift scenarios: `concept_drift`, `covariate_shift`, `label_shift`, `emerging_class`
+4. Scenario evaluation: `create_task11_scenarios`, `validate_task11_scenarios`, `task11_evaluation`, `check_emerging_combinations`, `evaluate_emerging_combination`
+5. Adaptation: `adaptation`
+6. Optimizer studies: `task12_optimizer_comparison`, `task13_complete`, `task13_oversampling_weight_tuning`
+7. Explainability: `task14_xai_analysis` (SHAP), `lime_analysis` (LIME)
+
+## Results
+
+Hyperparameter optimization (validation set):
+
+| Method | Accuracy | Macro F1 |
+|---|---|---|
+| PSO | 99.93% | 0.999 |
+| SA | 99.87% | 0.998 |
+| GA | 99.83% | 0.998 |
+
+PSO-optimized MLP under data shifts (test scenarios):
+
+| Scenario | Accuracy | Macro F1 |
+|---|---|---|
+| Historical | 99.78% | 0.996 |
+| Covariate shift | 99.78% | 0.996 |
+| Label shift | 99.78% | 0.996 |
+| Concept drift | 82.32% | 0.822 |
+| Emerging class (LOW) | 91.42% | 0.722 |
+
+Emerging class detection: the confidence threshold detected 0% of the unseen class. Combination-based rejection detected 100%, rejecting 3.3% of known records by mistake.
+
+Concept drift adaptation (evaluated on 3,000 drifted records not used for training):
+
+| New labelled records | Append | Replace outdated |
+|---|---|---|
+| 0 (no adaptation) | 82.6% | 82.6% |
+| 600 | 82.6% | 93.0% |
+| 1800 | 82.6% | 98.1% |
+| 3000 | 84.7% | 98.4% |
+
+SHAP and LIME both place the three impact features among the top five. They differ clearly on `attack_vector` and `attack_complexity`.
+
+## Limitations
+
+- Severity is defined by the CVSS rules from the eight features used, so the very high accuracy mostly reflects the model learning those rules.
+- The concept drift is simulated, and the adaptation experiment uses a single random seed.
+- The script that produced the SA results is not in `src/`.
