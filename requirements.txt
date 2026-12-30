@@ -1,0 +1,12 @@
+# Python 3.12 was used for testing
+scikit-learn==1.10.0   # needed to load the saved .joblib models
+numpy
+pandas
+scipy
+joblib
+matplotlib
+torch
+pyswarms
+shap
+lime
+jupyter
