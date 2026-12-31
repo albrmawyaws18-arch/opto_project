@@ -49,7 +49,7 @@ Run all scripts from the project root, for example `python src/data_preparation.
 2. Models: `missing_values_comparison`, `analyze_validation_generalization`, `hyperparameter_optimization` (PSO), `ga_hyperparameter_optimization_v2` (GA)
 3. Shift scenarios: `concept_drift`, `covariate_shift`, `label_shift`, `emerging_class`
 4. Scenario evaluation: `create_task11_scenarios`, `validate_task11_scenarios`, `task11_evaluation`, `check_emerging_combinations`, `evaluate_emerging_combination`
-5. Adaptation: `adaptation`
+5. Adaptation: `adaptation` (run `xai_adaptation` after step 8)
 6. Optimizer studies: `task12_optimizer_comparison`, `task13_complete`, `task13_oversampling_weight_tuning`
 7. Explainability: `task14_xai_analysis` (SHAP), `lime_analysis` (LIME)
 8. XAI classifier: `task18_xai_classifier`, `task19_xai_optimization`, `task20_xai_evaluation`
@@ -80,9 +80,9 @@ Concept drift adaptation (evaluated on 3,000 drifted records not used for traini
 | New labelled records | Append | Replace outdated |
 |---|---|---|
 | 0 (no adaptation) | 82.6% | 82.6% |
-| 600 | 82.6% | 93.0% |
-| 1800 | 82.6% | 98.1% |
-| 3000 | 84.7% | 98.4% |
+| 600 | 82.8% | 95.2% |
+| 1800 | 82.7% | 97.9% |
+| 3000 | 84.1% | 98.4% |
 
 SHAP and LIME both place the three impact features among the top five. They differ clearly on `attack_vector` and `attack_complexity`.
 
@@ -104,6 +104,8 @@ A second MLP was trained on SHAP attribution values (every feature for every cla
 | Emerging class (LOW) | 91.42% | 88.05% |
 
 No scenario improved with the XAI classifier. Details are in `task21_xai_discussion.md`.
+
+XAI retraining under concept drift (`xai_adaptation`): with outdated records replaced, the XAI classifier reached 95.1%, 98.1% and 98.4% accuracy using 600, 1,800 and 3,000 new records, close to the original model (95.2%, 97.9%, 98.4%).
 
 
 ## Limitations
