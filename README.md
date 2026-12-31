@@ -52,7 +52,7 @@ Run all scripts from the project root, for example `python src/data_preparation.
 5. Adaptation: `adaptation`
 6. Optimizer studies: `task12_optimizer_comparison`, `task13_complete`, `task13_oversampling_weight_tuning`
 7. Explainability: `task14_xai_analysis` (SHAP), `lime_analysis` (LIME)
-
+8. XAI classifier: `task18_xai_classifier`, `task19_xai_optimization`, `task20_xai_evaluation`
 ## Results
 
 Hyperparameter optimization (validation set):
@@ -85,6 +85,26 @@ Concept drift adaptation (evaluated on 3,000 drifted records not used for traini
 | 3000 | 84.7% | 98.4% |
 
 SHAP and LIME both place the three impact features among the top five. They differ clearly on `attack_vector` and `attack_complexity`.
+
+## XAI Classifier (Tasks 18-21)
+
+A second MLP was trained on SHAP attribution values (every feature for every class) with the original labels, then optimized with PSO.
+
+| XAI classifier (validation set) | Accuracy | Macro F1 |
+|---|---|---|
+| Before optimization | 99.92% | 0.998 |
+| After PSO | 99.93% | 0.999 |
+
+| Scenario | Original accuracy | XAI accuracy |
+|---|---|---|
+| Historical | 99.78% | 99.78% |
+| Covariate shift | 99.78% | 99.78% |
+| Label shift | 99.78% | 99.78% |
+| Concept drift | 82.32% | 82.32% |
+| Emerging class (LOW) | 91.42% | 88.05% |
+
+No scenario improved with the XAI classifier. Details are in `task21_xai_discussion.md`.
+
 
 ## Limitations
 
