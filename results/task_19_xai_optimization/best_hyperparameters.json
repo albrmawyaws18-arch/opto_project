@@ -1,0 +1,11 @@
+{
+    "hidden_layer_sizes": [
+        64,
+        32,
+        16
+    ],
+    "activation": "tanh",
+    "learning_rate_init": 0.00045898241814956476,
+    "alpha": 0.00013400367243354805,
+    "batch_size": 64
+}
